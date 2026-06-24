@@ -1,0 +1,55 @@
+Koyeb Neon Duel — как подключиться с другом прямо сейчас
+
+1) Создай GitHub репозиторий
+- Зайди на https://github.com/new
+- Repository name: koyeb-neon-duel
+- Можно Public или Private
+- Create repository
+
+2) Загрузи файлы проекта
+- На странице репозитория нажми Add file -> Upload files
+- Перетащи ВСЕ файлы и папку public из этой папки:
+  package.json
+  server.js
+  README_RU.md
+  start_local_windows.bat
+  .gitignore
+  public/index.html
+  public/client.js
+  public/style.css
+- Нажми Commit changes
+
+3) Создай сервис на Koyeb
+- Открой https://app.koyeb.com/
+- Create Web Service
+- Deployment method: GitHub
+- Если попросит доступ к GitHub — разреши Koyeb доступ к этому репозиторию
+- Выбери репозиторий koyeb-neon-duel
+- Branch: main
+- Builder: Buildpack
+- Instance: Free
+- Run command: npm start
+- Exposed port/Port: если спросит, поставь 8080. Если не спросит — оставь как есть.
+- Deploy
+
+4) Дождись HEALTHY / Running
+- Открой вкладку Logs
+- Должно быть: Koyeb Neon Duel server started
+- После успешного деплоя Koyeb даст ссылку вида:
+  https://koyeb-neon-duel-xxxxx.koyeb.app
+
+5) Подключение с другом
+- Ты открываешь эту ссылку
+- Друг открывает эту же ссылку
+- Вы вводите одинаковую комнату, например: test
+- Нажимаете ВОЙТИ В КОМНАТУ
+
+6) Если не видно друга
+- Проверьте, что ссылка одна и та же
+- Проверьте, что комната одинаковая: test
+- Открой страницу /health, например:
+  https://koyeb-neon-duel-xxxxx.koyeb.app/health
+  Там должно быть ok:true
+
+7) Если первая загрузка долгая
+- На бесплатном Koyeb сервер может просыпаться после простоя. Подожди и обнови страницу.

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Koyeb Neon Duel</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <section id="menu" class="panel">
+    <div class="logo">NEON<br><span>DUEL</span></div>
+    <p class="sub">Бесплатный тест онлайна: Koyeb + WebSocket</p>
+    <label>Имя</label>
+    <input id="name" maxlength="18" value="Player">
+    <label>Комната</label>
+    <input id="room" maxlength="24" value="test">
+    <button id="play">ВОЙТИ В КОМНАТУ</button>
+    <p class="hint">Вы с другом открываете одну ссылку Koyeb и вводите одну комнату.</p>
+    <p id="status" class="status">Не подключено</p>
+  </section>
+
+  <section id="hud" class="hud hidden">
+    <div><b id="roomLabel">room</b><span>комната</span></div>
+    <div><b id="ping">?</b><span>ping ms</span></div>
+    <div><b id="players">1</b><span>игроки</span></div>
+    <div><b id="score">0</b><span>очки</span></div>
+  </section>
+
+  <section id="feed" class="feed"></section>
+
+  <section id="help" class="help hidden">
+    <b>Управление</b> WASD / стрелки — движение, мышь — прицел, ЛКМ — выстрел, Shift / Space — рывок
+  </section>
+
+  <script src="/client.js"></script>
+</body>
+</html>
